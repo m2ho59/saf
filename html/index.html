@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S A F</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1511131341194-24e2eeeebb09?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+      backdrop-filter: blur(2px);
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 700px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 80px;
+      color: white;
+      margin-bottom: 20px;
+      letter-spacing: 10px;
+      text-shadow: 0 0 20px rgba(0,0,0,0.8);
+    }
+
+    p {
+      font-size: 24px;
+      margin-bottom: 30px;
+      line-height: 1.8;
+    }
+
+    .map-box {
+      background: #0f172a;
+      border: 2px solid #38bdf8;
+      border-radius: 15px;
+      padding: 30px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: #38bdf8;
+      color: black;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      transform: scale(1.05);
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>LUX PARTY<br>ROYAL</h1>
+
+    <p>
+      مرحباً بكم في صفحة <strong>LUX PARTY ROYAL</strong><br>
+      هذا ماب فورت نايت احترافي يحتوي على تحديات، أكشن، وأجواء فخمة مثل الصورة التي أرسلتها!
+    </p>
+
+    <div class="map-box">
+      <iframe 
+        src="https://fortnite.gg/island/3726-9048-0320" 
+        width="100%" 
+        height="400" 
+        style="border: none; border-radius: 12px; margin-bottom: 20px;">
+      </iframe>
+      <h2>🎮 Fortnite Map</h2>
+      <p>
+        استمتع بالماب وادخل التحدي مع أصدقائك.
+      </p>
+
+      <a href="https://fortnite.gg/island/3726-9048-0320" target="_blank" class="btn">ابدأ اللعب</a>
+
+      <div style="margin-top:25px; font-size:20px;">
+        📸 Instagram: 
+        <a href="https://instagram.com/sena.party" target="_blank" style="color:#38bdf8; text-decoration:none; font-weight:bold;">
+          @sena.party
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
